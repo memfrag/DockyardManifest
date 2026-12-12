@@ -31,16 +31,16 @@
       "channel" : "Release",
       "developer" : "Apparata AB",
       "displayName" : "Bootstrapp",
-      "dmgSHA256" : "09c9fc043861bf5fd543f85cb1562b8bc93ce95f0a4de3aa8df024a505f138df",
-      "dmgSize" : 3561270,
-      "dmgURL" : "https:\/\/github.com\/apparata\/Bootstrapp\/releases\/download\/1.7.2\/Bootstrapp-1.7.2.dmg",
+      "dmgSHA256" : "e62aa28c943672a84eeb63f2e3758d3d0da2bf3e9c0c9325d3bb0ed4795241bd",
+      "dmgSize" : 5675557,
+      "dmgURL" : "https:\/\/github.com\/apparata\/Bootstrapp\/releases\/download\/1.8.0\/Bootstrapp-1.8.0.dmg",
       "github" : {
         "owner" : "apparata",
         "repo" : "Bootstrapp"
       },
       "iconURL" : "https:\/\/raw.githubusercontent.com\/apparata\/Bootstrapp\/master\/.dockyard\/AppIcon.png?v=8138417faf8c",
       "id" : "se.apparata.Bootstrapp",
-      "releaseNotes" : "**Full Changelog**: https:\/\/github.com\/apparata\/Bootstrapp\/compare\/1.7.1...1.7.2",
+      "releaseNotes" : "**Full Changelog**: https:\/\/github.com\/apparata\/Bootstrapp\/compare\/1.7.2...1.8.0",
       "requiredVersion" : "13.0",
       "screenshotURLs" : [
         "https:\/\/raw.githubusercontent.com\/apparata\/Bootstrapp\/master\/.dockyard\/screenshots\/01.png?v=a76a5f5df6f5",
@@ -48,7 +48,7 @@
         "https:\/\/raw.githubusercontent.com\/apparata\/Bootstrapp\/master\/.dockyard\/screenshots\/03.png?v=ea2118436c4c"
       ],
       "summary" : "Instantiate app project templates.",
-      "version" : "1.7.2"
+      "version" : "1.8.0"
     },
     {
       "aboutURL" : "https:\/\/raw.githubusercontent.com\/apparata\/Embezel\/main\/.dockyard\/about.md?v=f19cfad4d652",
@@ -271,7 +271,7 @@
       "version" : "1.1.0"
     }
   ],
-  "generatedAt" : "2026-12-12T12:31:51Z",
+  "generatedAt" : "2026-12-12T13:25:34Z",
   "schemaVersion" : 1,
   "webApps" : [
     {
