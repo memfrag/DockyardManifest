@@ -56,22 +56,22 @@
       "channel" : "Release",
       "developer" : "Apparata AB",
       "displayName" : "Embezel",
-      "dmgSHA256" : "0ea57617d7bb4e1bcba8916ed1b1eca84a0bc94007a71c805296c988158c57fc",
-      "dmgSize" : 36002178,
-      "dmgURL" : "https:\/\/github.com\/apparata\/Embezel\/releases\/download\/2.2.0\/Embezel-2.2.0.dmg",
+      "dmgSHA256" : "279fcfbcac1b28996a960d5ab995ea6c66ae6c164885d4ee3b795c91bde141ed",
+      "dmgSize" : 35994613,
+      "dmgURL" : "https:\/\/github.com\/apparata\/Embezel\/releases\/download\/2.2.1\/Embezel-2.2.1.dmg",
       "github" : {
         "owner" : "apparata",
         "repo" : "Embezel"
       },
       "iconURL" : "https:\/\/raw.githubusercontent.com\/apparata\/Embezel\/main\/.dockyard\/AppIcon.png?v=3e66a4eabdc0",
       "id" : "se.apparata.AppSnap",
-      "releaseNotes" : "Batch processing: drop several screenshots and recordings, or a folder, to frame them all at once. One device picker per group with per-item overrides, drag a selection or everything out, export to a folder, and preview items large with Space.\n\n\n\n**Full Changelog**: https:\/\/github.com\/apparata\/Embezel\/compare\/2.1.0...2.2.0",
+      "releaseNotes" : "Update Sparkle to 2.10.1\n\n\n\n**Full Changelog**: https:\/\/github.com\/apparata\/Embezel\/compare\/2.2.0...2.2.1",
       "requiredVersion" : "14.0",
       "screenshotURLs" : [
 
       ],
       "summary" : "Add a bezel to iOS screenshots.",
-      "version" : "2.2.0"
+      "version" : "2.2.1"
     },
     {
       "aboutURL" : "https:\/\/raw.githubusercontent.com\/memfrag\/overdrift-release\/main\/.dockyard\/about.md?v=a5f977e610db",
@@ -102,16 +102,16 @@
       "channel" : "Release",
       "developer" : "Martin Johannesson",
       "displayName" : "RepoRanger",
-      "dmgSHA256" : "674f28f1c423324a58cebb9953b6be6ff46f9dd67ac1bacc8b7aa8bffbc8eecf",
-      "dmgSize" : 5689329,
-      "dmgURL" : "https:\/\/github.com\/memfrag\/RepoRanger\/releases\/download\/1.9.0\/RepoRanger-1.9.0.dmg",
+      "dmgSHA256" : "ef49870b711f554d9ed91dfc5fec2faa34a9a51972cc898694ba36bf44d45119",
+      "dmgSize" : 5737311,
+      "dmgURL" : "https:\/\/github.com\/memfrag\/RepoRanger\/releases\/download\/1.9.1\/RepoRanger-1.9.1.dmg",
       "github" : {
         "owner" : "memfrag",
         "repo" : "RepoRanger"
       },
       "iconURL" : "https:\/\/raw.githubusercontent.com\/memfrag\/RepoRanger\/main\/.dockyard\/AppIcon.png?v=38a26b69333c",
       "id" : "io.apparata.RepoRanger",
-      "releaseNotes" : "**Full Changelog**: https:\/\/github.com\/memfrag\/RepoRanger\/compare\/1.8.3...1.9.0",
+      "releaseNotes" : "**Full Changelog**: https:\/\/github.com\/memfrag\/RepoRanger\/compare\/1.9.0...1.9.1",
       "requiredVersion" : "26.0",
       "screenshotURLs" : [
         "https:\/\/raw.githubusercontent.com\/memfrag\/RepoRanger\/main\/.dockyard\/screenshots\/01.png?v=49cd8d517d7b",
@@ -119,7 +119,7 @@
         "https:\/\/raw.githubusercontent.com\/memfrag\/RepoRanger\/main\/.dockyard\/screenshots\/03.png?v=27b47c16f2c3"
       ],
       "summary" : "Keep track of your app projects.",
-      "version" : "1.9.0"
+      "version" : "1.9.1"
     },
     {
       "aboutURL" : "https:\/\/raw.githubusercontent.com\/memfrag\/Statement\/main\/.dockyard\/about.md?v=d139dedceaa3",
@@ -127,16 +127,16 @@
       "channel" : "Release",
       "developer" : "Martin Johannesson",
       "displayName" : "Statement",
-      "dmgSHA256" : "04d1612e523d45a1fbb28cee76b0a0a496e2a3718fdc081438d357fd6cb62124",
-      "dmgSize" : 6485284,
-      "dmgURL" : "https:\/\/github.com\/memfrag\/Statement\/releases\/download\/1.2.0\/Statement-1.2.0.dmg",
+      "dmgSHA256" : "39d2010db45d7990222a2544d255ae7b4128cf4d74ec635c66f6319653c921cf",
+      "dmgSize" : 6648416,
+      "dmgURL" : "https:\/\/github.com\/memfrag\/Statement\/releases\/download\/1.2.1\/Statement-1.2.1.dmg",
       "github" : {
         "owner" : "memfrag",
         "repo" : "Statement"
       },
       "iconURL" : "https:\/\/raw.githubusercontent.com\/memfrag\/Statement\/main\/.dockyard\/AppIcon.png?v=47571f24692e",
       "id" : "io.apparata.Statement",
-      "releaseNotes" : "- Added an amount range option to the transaction filter.\r\n\r\n[Full Changelog](https:\/\/github.com\/memfrag\/Statement\/compare\/1.1.0...1.2.0)",
+      "releaseNotes" : "**Full Changelog**: https:\/\/github.com\/memfrag\/Statement\/compare\/1.2.0...1.2.1",
       "requiredVersion" : "26.0",
       "screenshotURLs" : [
         "https:\/\/raw.githubusercontent.com\/memfrag\/Statement\/main\/.dockyard\/screenshots\/01.png?v=8de32fdc0758",
@@ -147,7 +147,7 @@
         "https:\/\/raw.githubusercontent.com\/memfrag\/Statement\/main\/.dockyard\/screenshots\/06.png?v=9ebc00c7099e"
       ],
       "summary" : "SEB bank statement analyzer.",
-      "version" : "1.2.0"
+      "version" : "1.2.1"
     },
     {
       "aboutURL" : "https:\/\/raw.githubusercontent.com\/memfrag\/Tempo\/main\/.dockyard\/about.md?v=dbce57428fbe",
@@ -155,22 +155,22 @@
       "channel" : "Release",
       "developer" : "Martin Johannesson",
       "displayName" : "Tempo",
-      "dmgSHA256" : "a6a07408c6f7d5ae9c2a9320063b54baaeffb05cca3e977065663457cc24a27c",
-      "dmgSize" : 4864196,
-      "dmgURL" : "https:\/\/github.com\/memfrag\/Tempo\/releases\/download\/1.1.1\/Tempo-1.1.1.dmg",
+      "dmgSHA256" : "bf2c37c48d2d41f04fd6423ff2eb72b85766f69d186a9f748f74b487cfb9c725",
+      "dmgSize" : 4949348,
+      "dmgURL" : "https:\/\/github.com\/memfrag\/Tempo\/releases\/download\/1.1.2\/Tempo-1.1.2.dmg",
       "github" : {
         "owner" : "memfrag",
         "repo" : "Tempo"
       },
       "iconURL" : "https:\/\/raw.githubusercontent.com\/memfrag\/Tempo\/main\/.dockyard\/AppIcon.png?v=b7a5798c9e4c",
       "id" : "io.apparata.app.tempo",
-      "releaseNotes" : "**Full Changelog**: https:\/\/github.com\/memfrag\/Tempo\/compare\/1.1.0...1.1.1",
+      "releaseNotes" : "**Full Changelog**: https:\/\/github.com\/memfrag\/Tempo\/compare\/1.1.1...1.1.2",
       "requiredVersion" : "26.0",
       "screenshotURLs" : [
         "https:\/\/raw.githubusercontent.com\/memfrag\/Tempo\/main\/.dockyard\/screenshots\/01.png?v=abf7e1f1bde0"
       ],
       "summary" : "Client for Noko time reporting.",
-      "version" : "1.1.1"
+      "version" : "1.1.2"
     },
     {
       "aboutURL" : "https:\/\/raw.githubusercontent.com\/memfrag\/Tokenforge\/main\/.dockyard\/about.md?v=6de03bae802f",
@@ -204,16 +204,16 @@
       "channel" : "Release",
       "developer" : "Martin Johannesson",
       "displayName" : "Unfold",
-      "dmgSHA256" : "3860c5eed22dba3baa77d29d8abced0c696da7d275786881f9a70d2a6dd14b32",
-      "dmgSize" : 5984361,
-      "dmgURL" : "https:\/\/github.com\/memfrag\/Unfold\/releases\/download\/1.12.0\/Unfold-1.12.0.dmg",
+      "dmgSHA256" : "342acd4cc76e058eda8dcdc22279f702400e17381965bbab0f0b0211ddce490f",
+      "dmgSize" : 5976583,
+      "dmgURL" : "https:\/\/github.com\/memfrag\/Unfold\/releases\/download\/1.12.1\/Unfold-1.12.1.dmg",
       "github" : {
         "owner" : "memfrag",
         "repo" : "Unfold"
       },
       "iconURL" : "https:\/\/raw.githubusercontent.com\/memfrag\/Unfold\/main\/.dockyard\/AppIcon.png?v=c50a2b04cb8e",
       "id" : "io.apparata.Unfold",
-      "releaseNotes" : "**Full Changelog**: https:\/\/github.com\/memfrag\/Unfold\/compare\/1.11.0...1.12.0",
+      "releaseNotes" : "**Full Changelog**: https:\/\/github.com\/memfrag\/Unfold\/compare\/1.12.0...1.12.1",
       "requiredVersion" : "26.3",
       "screenshotURLs" : [
         "https:\/\/raw.githubusercontent.com\/memfrag\/Unfold\/main\/.dockyard\/screenshots\/01.png?v=3887a79e1cbd",
@@ -221,7 +221,7 @@
         "https:\/\/raw.githubusercontent.com\/memfrag\/Unfold\/main\/.dockyard\/screenshots\/03.png?v=e69eecf7f270"
       ],
       "summary" : "View Markdown files.",
-      "version" : "1.12.0"
+      "version" : "1.12.1"
     },
     {
       "aboutURL" : "https:\/\/raw.githubusercontent.com\/memfrag\/Flowplan\/main\/.dockyard\/about.md?v=99b0fa723675",
@@ -229,22 +229,22 @@
       "channel" : "Release",
       "developer" : "Martin Johannesson",
       "displayName" : "Flowplan",
-      "dmgSHA256" : "b42291d4b3d04562cad296f9951adfc2b5ba593d51cd3123cc445858b8fbb5de",
-      "dmgSize" : 8568958,
-      "dmgURL" : "https:\/\/github.com\/memfrag\/Flowplan\/releases\/download\/1.1.0\/Flowplan-1.1.0.dmg",
+      "dmgSHA256" : "2d627ea622206b0fb1586fe99badeb6b0eb5ee040aad994ae2cc28aa5bc51e94",
+      "dmgSize" : 8624479,
+      "dmgURL" : "https:\/\/github.com\/memfrag\/Flowplan\/releases\/download\/1.1.1\/Flowplan-1.1.1.dmg",
       "github" : {
         "owner" : "memfrag",
         "repo" : "Flowplan"
       },
       "iconURL" : "https:\/\/raw.githubusercontent.com\/memfrag\/Flowplan\/main\/.dockyard\/AppIcon.png?v=62215e0c33be",
       "id" : "io.apparata.Flowplan",
-      "releaseNotes" : "## Smart Groups\n\nThe sidebar has a new **Smart Groups** section: saved, named filters over a project's tasks.\n\nCreate one with \"New Smart Group…\" and combine any of:\n\n- **Status** — blocked, ready, in progress, done, closed\n- **Priority** — low, medium, high\n- **Tags and categories** — comma-separated; a task matches if it has any one of them\n- **Deadline** — only overdue tasks, or only tasks due within a chosen number of days\n- **Text** — matched against title, description, notes, category and tags\n\nCriteria combine the way you'd expect: a group with two tags and two statuses matches tasks that have either tag *and* are in either status. Leave a criterion empty to ignore it.\n\nSelecting a smart group filters exactly as the Focus rows already do — non-matching tasks are dimmed on the graph and hidden from the list, board and timeline. Right-click a group to edit or delete it.\n\nSmart groups belong to a project and sync via iCloud along with everything else.",
+      "releaseNotes" : "**Full Changelog**: https:\/\/github.com\/memfrag\/Flowplan\/compare\/1.1.0...1.1.1",
       "requiredVersion" : "26.0",
       "screenshotURLs" : [
         "https:\/\/raw.githubusercontent.com\/memfrag\/Flowplan\/main\/.dockyard\/screenshots\/01.png?v=ab4ad9662b92"
       ],
       "summary" : "Plan work as a dependency graph, not a to-do list.",
-      "version" : "1.1.0"
+      "version" : "1.1.1"
     },
     {
       "aboutURL" : "https:\/\/raw.githubusercontent.com\/memfrag\/DueDate\/main\/.dockyard\/about.md?v=809045fa9214",
@@ -252,26 +252,26 @@
       "channel" : "Release",
       "developer" : "Martin Johannesson",
       "displayName" : "DueDate",
-      "dmgSHA256" : "08031e27c8f4f0330f749bea73becf4f5d2770f4d901ff2073c934a0b3929815",
-      "dmgSize" : 4424237,
-      "dmgURL" : "https:\/\/github.com\/memfrag\/DueDate\/releases\/download\/1.1.0\/DueDate-1.1.0.dmg",
+      "dmgSHA256" : "a4c4ee43aa89db694877c952e0b5e18d05e7b66d972ca0966fe7e5bf78e67422",
+      "dmgSize" : 4382487,
+      "dmgURL" : "https:\/\/github.com\/memfrag\/DueDate\/releases\/download\/1.1.1\/DueDate-1.1.1.dmg",
       "github" : {
         "owner" : "memfrag",
         "repo" : "DueDate"
       },
       "iconURL" : "https:\/\/raw.githubusercontent.com\/memfrag\/DueDate\/main\/.dockyard\/AppIcon.png?v=a0b177479806",
       "id" : "io.apparata.DueDate",
-      "releaseNotes" : "**Full Changelog**: https:\/\/github.com\/memfrag\/DueDate\/compare\/1.0.0...1.1.0",
+      "releaseNotes" : "**Full Changelog**: https:\/\/github.com\/memfrag\/DueDate\/compare\/1.1.0...1.1.1",
       "requiredVersion" : "26.0",
       "screenshotURLs" : [
         "https:\/\/raw.githubusercontent.com\/memfrag\/DueDate\/main\/.dockyard\/screenshots\/01.png?v=1f2b51a33f58",
         "https:\/\/raw.githubusercontent.com\/memfrag\/DueDate\/main\/.dockyard\/screenshots\/02.png?v=49ff1a61f084"
       ],
       "summary" : "Track subscriptions, bills and renewals.",
-      "version" : "1.1.0"
+      "version" : "1.1.1"
     }
   ],
-  "generatedAt" : "2026-12-12T21:46:39Z",
+  "generatedAt" : "2026-12-12T22:25:17Z",
   "schemaVersion" : 1,
   "webApps" : [
     {
